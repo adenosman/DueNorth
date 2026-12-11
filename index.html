@@ -1,0 +1,246 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>DueNorth | Case Study</title>
+    <link rel="stylesheet" href="../../project.css">
+</head>
+
+<body>
+    <header>
+        <a href="../../index.html">← Aden Osman / Portfolio</a>
+        <span>03 · PRODUCT STRATEGY</span>
+    </header>
+
+    <section class="banner sand">
+        <div class="eyebrow">STUDENT PRODUCTIVITY · TASK PRIORITISATION</div>
+        <h1>DueNorth<span>.</span></h1>
+        <p>
+            A focused assignment planner concept that makes the next best action
+            easier to see when deadlines compete.
+        </p>
+
+        <div class="tags">
+            <span>Problem framing</span>
+            <span>Prioritisation</span>
+            <span>MVP</span>
+            <span>Roadmap</span>
+        </div>
+    </section>
+
+    <main class="content">
+
+        <div class="notice">
+            <b>SELF-INITIATED CONCEPT</b>
+            <p>
+                Prototype data and priority scoring are illustrative.
+                The prioritisation heuristic is not validated and no academic
+                outcomes are claimed.
+            </p>
+        </div>
+
+        <div class="row">
+            <div>
+                <div class="eyebrow">01 / PROBLEM HYPOTHESIS</div>
+                <h2>When every task feels urgent, choosing what to do first is hard.</h2>
+            </div>
+
+            <p>
+                Students balance assignments, studying and group work across
+                courses. A list stores reminders but may not help compare
+                urgency, effort and importance. DueNorth explores a lightweight
+                view that explains why a task is ranked highly.
+            </p>
+        </div>
+
+        <div class="eyebrow">02 / INTERACTIVE MVP</div>
+        <h2>Try the prioritisation workflow</h2>
+
+        <p class="muted">
+            Add tasks. Your data stays in this browser. Score is a demo heuristic,
+            not a validated model.
+        </p>
+
+        <div class="app">
+
+            <div class="apphead">
+                <div>
+                    <b>DueNorth</b>
+                    <small>YOUR WORKLOAD · LOCAL DEMO</small>
+                </div>
+                <span class="pill">BROWSER ONLY</span>
+            </div>
+
+            <form id="form" class="taskform">
+
+                <label>
+                    Task name
+                    <input
+                        id="name"
+                        required
+                        maxlength="70"
+                        placeholder="Database assignment"
+                    >
+                </label>
+
+                <div class="formrow">
+
+                    <label>
+                        Due date
+                        <input id="date" type="date" required>
+                    </label>
+
+                    <label>
+                        Effort
+                        <select id="effort">
+                            <option value="1">Small</option>
+                            <option value="2" selected>Medium</option>
+                            <option value="3">Large</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Importance
+                        <select id="importance">
+                            <option value="1">Low</option>
+                            <option value="2" selected>Medium</option>
+                            <option value="3">High</option>
+                        </select>
+                    </label>
+
+                </div>
+
+                <button type="submit">+ Add task</button>
+
+            </form>
+
+            <div class="apphead" style="margin-top:20px">
+                <b id="count">0 open tasks</b>
+
+                <select id="filter">
+                    <option value="open">Open</option>
+                    <option value="all">All</option>
+                    <option value="done">Completed</option>
+                </select>
+            </div>
+
+            <div id="list"></div>
+
+            <p class="muted">
+                Priority considers deadline proximity, importance and effort.
+                Users should be able to override the ranking.
+            </p>
+
+        </div>
+
+        <div class="row">
+            <div>
+                <div class="eyebrow">03 / PRODUCT DECISIONS</div>
+                <h2>Explain ranking; preserve user control.</h2>
+            </div>
+
+            <div>
+                <h3>Heuristic</h3>
+                <p>
+                    Nearer deadlines increase urgency; importance adds weight;
+                    large tasks receive a small planning adjustment. The
+                    prototype displays a reason so ranking is inspectable.
+                </p>
+
+                <h3>Trade-off</h3>
+                <p>
+                    A single score is easy to scan but hides personal context.
+                    Students should be able to pin a task or change importance
+                    instead of treating the algorithm as an authority.
+                </p>
+            </div>
+        </div>
+
+        <div class="row">
+            <div>
+                <div class="eyebrow">04 / MVP ROADMAP</div>
+                <h2>Ship a useful loop, then learn.</h2>
+            </div>
+
+            <div class="roadmap">
+
+                <div>
+                    <b>NOW / MVP</b>
+                    <span>
+                        Create task, due date, importance, effort, transparent
+                        priority, complete task.
+                    </span>
+                </div>
+
+                <div>
+                    <b>NEXT / VALIDATE</b>
+                    <span>
+                        Calendar, reminder preference, course grouping,
+                        weekly planning test.
+                    </span>
+                </div>
+
+                <div>
+                    <b>LATER / EVIDENCE-LED</b>
+                    <span>
+                        Cross-device sync, collaboration and integrations
+                        only if research supports them.
+                    </span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="row">
+            <div>
+                <div class="eyebrow">05 / VALIDATION PLAN</div>
+                <h2>Test the decision, not just the interface.</h2>
+            </div>
+
+            <ol>
+                <li>
+                    Interview 5 students about the last time they nearly
+                    missed a deadline.
+                </li>
+                <li>
+                    Ask them to rank competing tasks before and after
+                    using the prototype.
+                </li>
+                <li>
+                    Observe whether they understand the ranking explanation.
+                </li>
+                <li>
+                    Ask what they would override and why.
+                </li>
+                <li>
+                    Revise the model and test with a different task set.
+                </li>
+            </ol>
+        </div>
+
+        <div class="row">
+            <div>
+                <div class="eyebrow">06 / WHAT I WOULD LEARN</div>
+                <h2>Check whether ranking is the real problem.</h2>
+            </div>
+
+            <p>
+                Students may struggle more with estimating effort, remembering
+                deadlines or coordinating group assignments than deciding
+                priority. If so, revise the roadmap. A PM should be willing
+                to change the problem statement rather than defend the first
+                feature idea.
+            </p>
+        </div>
+
+        <div class="next">
+            <a href="../pocketscope/index.html">PocketScope ↗</a>
+            <a href="../../index.html">Portfolio ↑</a>
+        </div>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
